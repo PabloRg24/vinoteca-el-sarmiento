@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con Vinoteca El Sarmiento. Puedes escribirnos un mensaje o llamar directamente. Nuestro equipo está disponible para ayudarte.">
+    <title>Contacto | Vinoteca El Sarmiento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+    <!-- HEADER Y NAVEGACIÓN -->
+    <header role="banner">
+        <div class="header-container">
+            <h1 class="logo">🍷 El Sarmiento</h1>
+            <nav role="navigation" aria-label="navegación principal">
+                <a href="index.html" aria-label="Ir a la página de inicio">Inicio</a>
+                <a href="vinos.html" aria-label="Ir al catálogo de vinos">Vinos</a>
+                <a href="contacto.html" aria-current="page" aria-label="Página actual: Contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main role="main">
+        <div class="contact-container">
+            <h1 class="contact-title">📞 Ponte en Contacto</h1>
+            <p class="contact-subtitle">¿Tienes preguntas? Nos encantaría saber de ti. Rellena el formulario y nos pondremos en contacto lo antes posible.</p>
+
+            <!-- FORMULARIO DE CONTACTO -->
+            <form method="POST" action="#" role="form" aria-label="Formulario de contacto">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico *</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono (Opcional)</label>
+                    <input type="tel" id="telefono" name="telefono">
+                </div>
+
+                <div class="form-group">
+                    <label for="asunto">Asunto *</label>
+                    <input type="text" id="asunto" name="asunto" placeholder="Ej: Recomendación de vino, Consulta sobre envío..." required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" required aria-required="true" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+
+                <button type="submit" class="form-button">Enviar Mensaje</button>
+            </form>
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <section class="contact-info">
+                <h2 class="contact-info-title">También Puedes Contactarnos Por:</h2>
+                
+                <div class="info-item">
+                    <span class="info-label">📍 Dirección:</span>
+                    Calle Principal 123, 28100 Villaverde, Madrid
+                </div>
+
+                <div class="info-item">
+                    <span class="info-label">📞 Teléfono:</span>
+                    +34 91 XXXX XXXX
+                </div>
+
+                <div class="info-item">
+                    <span class="info-label">📧 Email:</span>
+                    info@elsarmiento.es
+                </div>
+
+                <div class="info-item">
+                    <span class="info-label">🕐 Horario:</span>
+                    Lunes - Sábado: 10:00 - 20:00<br>
+                    Domingo: 12:00 - 19:00
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <p>&copy; 2024 Vinoteca El Sarmiento. Todos los derechos reservados.</p>
+        <p>📍 Villaverde, Madrid | 📞 +34 91 XXXX XXXX | 📧 prg0036@alu.medac.es</p>
+    </footer>
+</body>
+</html>
